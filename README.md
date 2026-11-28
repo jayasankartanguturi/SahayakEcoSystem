@@ -58,8 +58,8 @@ An AI-powered assistant designed to help individuals and professionals access in
 
 A business-to-business platform focused on connecting buyers, sellers, suppliers and businesses.
 
-<a href="https://github.com/venkatavarshith999/SAHAYAK-B2B">
-  <img src="https://img.shields.io/badge/View%20Repository-0F766E?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="https://sahayak-b2b.netlify.app/">
+  <img src="https://img.shields.io/badge/Visit%20Live%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 
 </td>
