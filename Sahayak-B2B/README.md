@@ -1,520 +1,400 @@
-# 💜 SAHAYAK B2B — AI-Powered Business & Trade Marketplace
+# 🏢 Sahayak B2B
+### Marketplace & Trade Management Platform
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=750&lines=Connecting+Businesses+Through+Technology;Discover.+Connect.+Trade.+Grow.;A+Smarter+B2B+Marketplace;Simplifying+Business+Transactions" alt="Sahayak B2B Animated Heading"/>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=28&pause=1000&color=7C3AED&center=true&vCenter=true&width=800&lines=Smart+Business.+Better+Connections.;Discover+Suppliers.+Compare+Prices.;Negotiate+Smarter.+Trade+Better.;Powered+by+AI.+Built+for+Business." alt="SAHAYAK B2B animated heading" />
+<p align="center">
+  <a href="https://github.com/venkatavarshith999/SAHAYAK-B2B">
+    <img src="https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github" alt="GitHub Repository"/>
+  </a>
+  <a href="https://sahayak-ai-customer-website.vercel.app/">
+    <img src="https://img.shields.io/badge/Related%20Platform-Sahayak%20AI-blue?style=for-the-badge" alt="Sahayak AI"/>
+  </a>
+</p>
 
-### Connecting Buyers, Retailers, Wholesalers, Manufacturers & Logistics Partners
-
-**An intelligent B2B commerce platform designed to simplify business discovery, procurement, negotiation and trade management.**
-
-<br/>
-
-[![Live Website](https://img.shields.io/badge/🌐_Live_Website-Visit_Sahayak-7C3AED?style=for-the-badge)](https://sahayak-b2b.netlify.app/)
-[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-16142C?style=for-the-badge&logo=github)](https://github.com/venkatavarshith999/SAHAYAK-B2B)
-
-<br/>
-
-![JavaScript](https://img.shields.io/badge/JavaScript-ES_Modules-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-20+-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-4-000000?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-ORM-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![Gemini](https://img.shields.io/badge/Google_Gemini-AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Netlify](https://img.shields.io/badge/Netlify-Deployment-00C7B7?style=flat-square&logo=netlify&logoColor=white)
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/Project-B2B%20Marketplace-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Focus-Business%20Trade-16A34A?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Platform-Web%20Application-orange?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Status-Active%20Development-purple?style=flat-square"/>
+</p>
 
 ---
 
-## 🌐 Explore the Sahayak Ecosystem
+## 🚀 About Sahayak B2B
 
-The Sahayak ecosystem consists of two connected platforms designed to provide AI assistance and simplify business operations.
+**Sahayak B2B** is a business-to-business marketplace and trade management platform designed to connect businesses, suppliers, manufacturers, wholesalers, distributors, retailers, farmers, artisans, and institutional buyers through a common digital platform.
 
-| Platform | Live Website | GitHub Repository |
-|---|---|---|
-| 💜 **Sahayak AI — Customer Portal** | [Visit Website](https://sahayak-ai-customer-website.vercel.app/) | [View Repository](https://github.com/jayasankartanguturi/SAHAYAK-AI-CUSTOMER-WEBSITE) |
-| 🏢 **Sahayak B2B — Business Portal** | [Visit Website](https://sahayak-b2b.netlify.app/) | [View Repository](https://github.com/venkatavarshith999/SAHAYAK-B2B) |
+The platform aims to simplify the way businesses discover suppliers, explore products, communicate with potential partners, request quotations, negotiate prices, and manage bulk purchasing requirements.
 
-### 💜 Sahayak AI — Customer Portal
+Traditional business transactions often depend on personal contacts, offline communication, and scattered information. Sahayak B2B aims to bring these activities into one organised digital marketplace.
 
-**AI Assistance for Every Profession**
+Our goal is to make business connections easier, improve product discovery, and support smoother trade interactions between buyers and sellers.
 
-An AI-powered customer platform designed to provide profession-based assistance, multilingual support and useful information through a unified interface.
+### 🎯 Our Vision
 
-- [🌐 Live Website](https://sahayak-ai-customer-website.vercel.app/)
-- [💻 GitHub Repository](https://github.com/jayasankartanguturi/SAHAYAK-AI-CUSTOMER-WEBSITE)
+To create a connected digital business ecosystem where businesses can discover reliable partners, exchange trade information, and grow through technology.
 
-### 🏢 Sahayak B2B — Business & Trade Portal
+**Discover Businesses. Connect with Partners. Simplify Trade. Grow Together.**
 
-**Smart Business. Better Connections. Stronger Trade.**
+## 🌐 Project Links
 
-An AI-powered marketplace connecting retailers, buyers, wholesalers, manufacturers and logistics partners.
-
-- [🌐 Live Website](https://sahayak-b2b.netlify.app/)
-- [💻 GitHub Repository](https://github.com/venkatavarshith999/SAHAYAK-B2B)
-
----
-
-## ✨ About the Project
-
-**SAHAYAK B2B** is an AI-powered business and trade marketplace that connects different participants in the supply chain through a unified digital platform.
-
-The platform helps businesses discover suppliers, explore products, manage quotations, negotiate prices and coordinate business operations.
-
-It combines AI-powered market assistance with structured business workflows to make B2B procurement more accessible and efficient.
-
-### 🎯 Our Mission
-
-To simplify business transactions by connecting the right buyers and sellers through intelligent technology, transparent pricing and smarter negotiation.
-
----
-
-## 🚀 Key Features
-
-<table>
-<tr>
-<td width="50%">
-
-### 🤖 AI Business Assistant
-
-- Gemini-powered business assistance.
-- Role-aware AI responses.
-- Business-related queries.
-- Market intelligence assistance.
-
-</td>
-<td width="50%">
-
-### 🤝 KAEN Negotiation Engine
-
-- Structured multi-round negotiation.
-- Automated concession curves.
-- Buyer-seller negotiation workflows.
-- Dual-party approval.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🏢 Business Management
-
-- Business registration.
-- Organization profiles.
-- Business verification.
-- Role-based access control.
-
-</td>
-<td width="50%">
-
-### 📦 Product & Procurement
-
-- Product catalogue management.
-- Buyer and seller connectivity.
-- RFQ management.
-- Quotations and orders.
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🚚 Logistics Management
-
-- Logistics partner portal.
-- Shipment tracking workflows.
-- Delivery assignments.
-- Proof of delivery.
-
-</td>
-<td width="50%">
-
-### 🛡️ Security & Administration
-
-- Secure authentication.
-- Google OAuth.
-- Admin verification.
-- Audit logging.
-- Organization-level isolation.
-
-</td>
-</tr>
-</table>
-
----
-
-## 👥 Five Dedicated Portals
-
-| Portal | Purpose |
+| Resource | Link |
 |---|---|
-| 🛒 Retailer / Buyer | Discover suppliers, request quotations and negotiate |
-| 📦 Wholesaler / Seller | Manage products, enquiries and quotations |
-| 🏭 Manufacturer | Manage production capacity and bulk orders |
-| 🚚 Logistics Partner | Manage shipment and delivery workflows |
-| 🔐 Super Admin | Manage users, business verification and platform operations |
+| B2B GitHub Repository | https://github.com/venkatavarshith999/SAHAYAK-B2B |
+| Related Sahayak AI Website | https://sahayak-ai-customer-website.vercel.app/ |
 
-Each portal provides role-specific functionality through a unified platform.
+> **Note:** The Sahayak AI link above is the related customer-facing AI platform. It is not presented as the deployed Sahayak B2B website.
 
----
+## 💼 Who Can Use Sahayak B2B?
 
-## 🧠 KAEN — Intelligent Negotiation Engine
+Sahayak B2B is intended to support different types of businesses and commercial users.
 
-KAEN is the platform's structured negotiation engine.
+| User Category | Purpose |
+|---|---|
+| Retailers | Discover products and connect with suppliers |
+| Wholesalers | Reach retailers and manage bulk enquiries |
+| Distributors | Connect with manufacturers and business buyers |
+| Manufacturers | Showcase products and find business customers |
+| Farmers | Connect with buyers and explore market opportunities |
+| Artisans | Present products and reach potential business partners |
+| Institutional Buyers | Find suppliers for large-scale purchasing |
+| Suppliers | Showcase offerings and receive business enquiries |
 
-It supports multi-round bargaining through concession curves and negotiation workflows.
+## ✨ Key Features
 
-**Negotiation Flow**
+### 1. Business Marketplace
+- A common platform for business discovery.
+- Connect buyers and sellers.
+- Explore business opportunities.
+- Discover products and services.
+- Support different business categories.
 
-1. Buyer initiates a negotiation.
-2. Seller reviews the proposed terms.
-3. KAEN evaluates the negotiation round.
-4. Both parties review the updated offer.
-5. The parties approve the final terms.
+### 2. Business Profiles
+- Create business profiles.
+- Present business information.
+- Display business categories and offerings.
+- Help potential partners understand business capabilities.
+- Improve business visibility.
 
-**Goal:** Make bulk procurement negotiations more structured and transparent.
+### 3. Product and Service Discovery
+- Explore available products and services.
+- Discover potential suppliers.
+- Browse business offerings.
+- Make product discovery easier.
+- Support business-to-business purchasing requirements.
 
----
+### 4. Buyer and Seller Connectivity
+- Connect buyers with sellers.
+- Discover potential business partners.
+- Support business enquiries.
+- Improve communication between businesses.
+- Encourage long-term business relationships.
 
-## 🏗️ System Architecture
+### 5. Bulk Orders and Quotations
+- Support bulk purchasing requirements.
+- Request product quotations.
+- Share purchasing requirements.
+- Compare supplier offers.
+- Simplify business purchasing discussions.
 
-```mermaid
-flowchart TB
-    A["SAHAYAK B2B Platform"]
+### 6. Business Communication
+- Support buyer-seller communication.
+- Exchange business enquiries.
+- Discuss product requirements.
+- Coordinate potential transactions.
+- Improve communication between business partners.
 
-    A --> B["Frontend"]
-    A --> C["Backend"]
+### 7. Trade Management
+- Organise business enquiries.
+- Support purchasing and selling workflows.
+- Improve visibility into business interactions.
+- Provide a foundation for more structured trade operations.
 
-    B --> D["Vite + Vanilla JavaScript"]
+*Feature availability depends on the current implementation in the repository. Planned capabilities are described separately in the roadmap.*
 
-    C --> E["Node.js + Express"]
-    E --> F["Prisma ORM"]
-    F --> G[("PostgreSQL")]
+## 🏗️ Platform Architecture
 
-    E --> H["Google Gemini AI"]
-    E --> I["KAEN Engine"]
-    E --> J["Authentication & RBAC"]
+Sahayak B2B is organised around business users, marketplace functionality, backend services, and data management.
 
-    K["Netlify Deployment"] --> B
+```text
+                  SAHAYAK B2B
+                       |
+                       ▼
+                USER INTERFACE
+                       |
+          ┌────────────┼────────────┐
+          |            |            |
+          ▼            ▼            ▼
+        BUYERS       SELLERS    BUSINESSES
+          |            |            |
+          └────────────┼────────────┘
+                       |
+                       ▼
+                  BACKEND API
+                       |
+          ┌────────────┼────────────┐
+          |            |            |
+          ▼            ▼            ▼
+      USER MODULE  MARKETPLACE  TRADE MODULE
+                       |
+                       ▼
+                    DATABASE
+                       |
+                       ▼
+              BUSINESS DATA STORAGE
 ```
 
-### Technology Stack
+*This is a conceptual high-level architecture. Refer to the actual source code for the implemented modules, routes, and database structure.*
 
-| Layer | Technology |
+## 🧠 Technology Stack
+
+The following table provides a high-level technology overview. Confirm exact frameworks, packages, and versions using the repository's source code and dependency files before treating this as a verified inventory.
+
+| Category | Technology |
 |---|---|
-| Frontend | Vite 5, Vanilla JavaScript |
-| Styling | Custom CSS Design System |
-| Backend | Node.js, Express.js |
-| Database | PostgreSQL |
-| ORM | Prisma |
-| AI Integration | Google Gemini 2.5 Flash |
-| Authentication | Argon2id, Google OAuth |
-| Sessions | HttpOnly Cookies |
-| Deployment | Netlify |
+| Frontend | Verify from repository |
+| Programming Language | Verify from repository |
+| Backend | Verify from repository |
+| Database | Verify from repository |
+| Authentication | Verify from repository |
+| API Communication | Verify from repository |
+| Deployment | Verify from repository |
+| Version Control | Git and GitHub |
 
----
+## 🔄 Business Workflow
 
-## 🎨 UI / UX Design
+The intended marketplace workflow is:
 
-SAHAYAK B2B follows a modern purple-and-white SaaS design system.
-
-**Brand Identity**
-
-- Primary Purple: `#7C3AED`
-- Deep Purple: `#6D28D9`
-- Soft Lavender: `#F5F3FF`
-- White: `#FFFFFF`
-- Background: `#F7F7FB`
-- Primary Text: `#16142C`
-
-**Design Elements**
-
-- Clean dashboard layouts.
-- Rounded cards and subtle shadows.
-- Responsive navigation.
-- Consistent typography.
-- Smooth page transitions.
-- Interactive hover effects.
-- Animated gradient backgrounds.
-
-### ✨ Motion & Micro-Interactions
-
-The frontend includes a dedicated animation stylesheet.
-
-- Fade-in page entrances.
-- Slide-up content transitions.
-- Floating dashboard elements.
-- Animated gradients.
-- Shimmer effects.
-- Smooth hover lift.
-- Interactive ripple effects.
-- Typing indicators.
-- Staggered card animations.
-
-The animation system is designed to make the interface feel responsive without distracting users from business workflows.
-
----
-
-## 🔐 Security Architecture
-
-- Argon2id password hashing.
-- HttpOnly session cookies.
-- SHA-256 hashed session token storage.
-- Role-based access control (RBAC).
-- Organization-level access isolation.
-- Google OAuth verification.
-- API rate limiting.
-- CSRF origin protection.
-- Security headers using Helmet.
-- Tamper-evident audit logs.
-
----
+```text
+      BUSINESS REGISTRATION
+                |
+                ▼
+       CREATE BUSINESS PROFILE
+                |
+                ▼
+       EXPLORE MARKETPLACE
+                |
+                ▼
+       DISCOVER PRODUCTS
+                |
+                ▼
+       CONNECT WITH SUPPLIERS
+                |
+                ▼
+       SEND BUSINESS ENQUIRY
+                |
+                ▼
+       REQUEST QUOTATION
+                |
+                ▼
+       NEGOTIATE REQUIREMENTS
+                |
+                ▼
+       PROCEED WITH TRADE
+```
 
 ## 📁 Project Structure
+
+The following is an illustrative structure for organising a B2B marketplace application. Actual folders and filenames may differ from the current repository.
 
 ```text
 SAHAYAK-B2B/
 │
-├── backend/
-│   ├── src/
-│   │   ├── server.js
-│   │   ├── auth/
-│   │   ├── ai/
-│   │   ├── kaen/
-│   │   ├── config/
-│   │   ├── middleware/
-│   │   └── routes/
-│   │
-│   └── prisma/
-│       └── schema.prisma
-│
 ├── frontend/
-│   ├── index.html
-│   ├── vite.config.js
+│   ├── public/
 │   └── src/
-│       ├── main.js
-│       ├── router.js
-│       ├── store.js
-│       ├── api.js
-│       │
-│       ├── styles/
-│       │   ├── design-system.css
-│       │   ├── components.css
-│       │   └── animations.css
-│       │
+│       ├── assets/
 │       ├── components/
-│       │   ├── sidebar.js
-│       │   ├── ai-copilot.js
-│       │   ├── kaen-room.js
-│       │   └── toast.js
-│       │
-│       └── pages/
-│           ├── welcome.js
-│           ├── login.js
-│           ├── register.js
-│           └── dashboard/
+│       ├── pages/
+│       ├── services/
+│       ├── hooks/
+│       ├── context/
+│       └── App.jsx
 │
-├── netlify/
-│   └── server/
+├── backend/
+│   ├── controllers/
+│   ├── routes/
+│   ├── models/
+│   ├── middleware/
+│   ├── config/
+│   └── server.js
 │
-├── netlify.toml
 ├── package.json
+├── .gitignore
 └── README.md
 ```
 
----
-
 ## ⚙️ Getting Started
+
+Follow these steps to run the project locally. The commands below are a general guide; use the actual package locations and scripts defined in the repository.
 
 ### Prerequisites
 
-- Node.js 20 or higher.
-- PostgreSQL 15 or compatible PostgreSQL database.
-- Google Gemini API key.
-- Google OAuth credentials (if using Google Sign-In).
+Install the following:
+
+- Node.js
+- npm
+- Git
+- Visual Studio Code (recommended)
 
 ### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/venkatavarshith999/SAHAYAK-B2B.git
+```
 
+### 2. Navigate to the Project
+
+```bash
 cd SAHAYAK-B2B
 ```
 
-### 2. Install Dependencies
+### 3. Install Dependencies
+
+If the repository has separate frontend and backend applications, install dependencies in each directory:
 
 ```bash
-npm run install:all
+cd frontend
+npm install
 ```
-
-### 3. Configure Environment Variables
-
-Create the backend environment file:
 
 ```bash
-cp backend/.env.example backend/.env
+cd ../backend
+npm install
 ```
 
-Configure the following values:
+If the repository uses a different folder structure, follow its actual `package.json` files.
+
+### 4. Configure Environment Variables
+
+Create the required `.env` file in the relevant application directory.
+
+Example placeholders:
 
 ```env
-DATABASE_URL="your-postgresql-connection-string"
-
-PORT=4000
-NODE_ENV="development"
-
-FRONTEND_ORIGIN="http://localhost:5173"
-
-SESSION_SECRET="your-secure-session-secret"
-SESSION_TTL_HOURS=24
-
-GOOGLE_CLIENT_ID="your-google-client-id"
-GOOGLE_CLIENT_SECRET="your-google-client-secret"
-GOOGLE_REDIRECT_URI="http://localhost:4000/api/auth/google/callback"
-
-GEMINI_API_KEY="your-gemini-api-key"
-GEMINI_MODEL="gemini-2.5-flash"
+PORT=
+DATABASE_URL=
+MONGODB_URI=
+JWT_SECRET=
+API_BASE_URL=
 ```
 
-Never commit real API keys, passwords or database credentials.
+Only configure variables that are required by the actual project. Never commit API keys, passwords, database credentials, or other secrets to GitHub.
 
-### 4. Generate Prisma Client
+### 5. Start the Application
+
+Use the development scripts specified in the respective `package.json` files.
+
+A common example is:
 
 ```bash
-npm run db:generate
+npm run dev
 ```
 
-### 5. Run Database Migrations
+### 6. Build for Production
+
+If a frontend production build script is available:
 
 ```bash
-npm run db:migrate
+npm run build
 ```
 
-### 6. Start Backend
+## 🔐 Security and Reliability
 
-```bash
-npm run dev:backend
-```
+Security and reliable business information handling are important for a B2B marketplace.
 
-Backend:
+Recommended practices include:
 
-`http://localhost:4000`
+- Secure user authentication.
+- Role-based access control for business users.
+- Input validation and error handling.
+- Protected backend routes.
+- Secure database access.
+- Environment-based secret management.
+- Safe handling of business information.
+- Appropriate access controls for business enquiries and transactions.
 
-### 7. Start Frontend
+## 🛣️ Future Roadmap
 
-Open another terminal:
+Sahayak B2B aims to improve its marketplace and trade management capabilities over time.
 
-```bash
-npm run dev:frontend
-```
-
-Frontend:
-
-`http://localhost:5173`
-
----
-
-## 🌐 Deployment
-
-The project includes Netlify deployment configuration.
-
-**Live Application**
-
-[https://sahayak-b2b.netlify.app/](https://sahayak-b2b.netlify.app/)
-
-**Deployment Configuration**
-
-- Frontend build output: `frontend/dist`
-- Deployment configuration: `netlify.toml`
-- Netlify build command: `npm run build:netlify`
-- Node.js version configured in Netlify: 24
-
-Production deployment requires correctly configured database, authentication and AI environment variables.
-
----
-
-## 🔌 API Overview
-
-| API Route | Purpose |
+| Improvement | Objective |
 |---|---|
-| `/api/auth` | Authentication |
-| `/api/org` | Organization management |
-| `/api/buyer` | Buyer operations |
-| `/api/seller` | Seller operations |
-| `/api/worker` | Worker operations |
-| `/api/logistics` | Logistics operations |
-| `/api/rfqs` | Request for quotation |
-| `/api/orders` | Order management |
-| `/api/ai/chat` | AI business assistant |
-| `/api/kaen/negotiate` | Negotiation engine |
-| `/api/notifications` | Notifications |
-| `/api/admin` | Administration |
+| Verified Business Profiles | Improve trust between buyers and sellers |
+| Advanced Product Search | Make product discovery easier |
+| Smart Supplier Matching | Connect buyers with relevant suppliers |
+| Quotation Management | Simplify quotation requests and responses |
+| Negotiation Module | Support structured price discussions |
+| Bulk Order Management | Improve bulk purchasing workflows |
+| Business Messaging | Improve buyer-seller communication |
+| Order Tracking | Provide better visibility into order progress |
+| Reviews and Ratings | Help businesses evaluate potential partners |
+| Analytics Dashboard | Provide useful business insights |
+| Multilingual Interface | Make the platform more accessible |
+| AI-Based Recommendations | Improve product and supplier discovery |
 
----
+## 🎯 Project Objectives
 
-## 🗺️ Future Development
+1. Digitise business-to-business connections.
+2. Make supplier and product discovery easier.
+3. Connect buyers, sellers, manufacturers, and distributors.
+4. Support bulk purchasing requirements.
+5. Simplify business enquiries and quotation workflows.
+6. Improve business communication.
+7. Build a scalable digital marketplace for business growth.
 
-- Expand AI-powered business intelligence.
-- Improve supplier and product discovery.
-- Enhance negotiation capabilities.
-- Expand logistics integrations.
-- Improve marketplace analytics.
-- Strengthen scalability and security.
-- Introduce additional business categories.
+## 🔗 Relationship with Sahayak AI
 
----
+Sahayak B2B and Sahayak AI are separate platforms with different primary purposes.
+
+| Platform | Primary Purpose |
+|---|---|
+| Sahayak AI | AI Assistance for Every Profession |
+| Sahayak B2B | Marketplace & Trade Management |
+
+Sahayak AI focuses on providing AI-powered assistance to users, while Sahayak B2B focuses on business discovery, buyer-seller connectivity, and trade-related activities.
+
+Both projects contribute to the broader Sahayak ecosystem while maintaining separate applications and responsibilities.
+
+**Sahayak AI Website:** https://sahayak-ai-customer-website.vercel.app/
 
 ## 🤝 Contributing
 
 Contributions and suggestions are welcome.
 
-1. Fork the repository.
-2. Create a feature branch.
+To contribute:
+
+1. Fork this repository.
+2. Create a new branch.
 3. Make your changes.
 4. Test your implementation.
-5. Submit a pull request.
+5. Submit a Pull Request with a clear description.
+
+## 👨‍💻 Project Team
+
+Add the current B2B project contributors and their responsibilities here.
+
+## 🎓 Academic Information
+
+**Programme:** B.Tech – Computer Science and Engineering  
+**Specialisation:** Product Engineering with AI  
+**Institution:** SRM University-AP
+
+## 📜 License
+
+Add the appropriate open-source license to this repository before specifying reuse and distribution permissions.
 
 ---
 
-## 💜 Project Links
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=23&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=Connecting+Businesses;Simplifying+Trade;Creating+Opportunities;Sahayak+B2B+%E2%80%94+Grow+Together" alt="Sahayak B2B Closing Animation"/>
+</p>
 
-<div align="center">
-
-### 💜 SAHAYAK AI — Customer Portal
-
-**AI Assistance for Every Profession**
-
-[🌐 Visit Sahayak AI Website](https://sahayak-ai-customer-website.vercel.app/)
-
-[💻 Explore Sahayak AI Repository](https://github.com/jayasankartanguturi/SAHAYAK-AI-CUSTOMER-WEBSITE)
-
----
-
-### 🏢 SAHAYAK B2B — Business & Trade Portal
-
-**Smart Business. Better Connections. Stronger Trade.**
-
-[🌐 Visit Sahayak B2B Website](https://sahayak-b2b.netlify.app/)
-
-[💻 Explore Sahayak B2B Repository](https://github.com/venkatavarshith999/SAHAYAK-B2B)
-
-</div>
-
----
-
-## 📄 License
-
-Private project. All rights reserved.
-
----
-
-<div align="center">
-
-### 💜 Built to Connect People, Assist Professions & Simplify Trade.
-
-**SAHAYAK AI × SAHAYAK B2B**
-
-*Discover • Connect • Assist • Negotiate • Grow*
-
-</div>
+<p align="center">
+  **SAHAYAK B2B — Marketplace & Trade Management**
+  <br/>
+  Connecting businesses and creating opportunities through technology.
+</p>
