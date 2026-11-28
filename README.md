@@ -1,181 +1,230 @@
 # 🌐 SAHAYAK ECOSYSTEM
-### One Ecosystem. Two Independent Platforms. One Vision for Accessible AI & B2B Trade.
+### One Ecosystem. Two Independent Platforms. One Vision.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=30&duration=2600&pause=900&color=2563EB&center=true&vCenter=true&width=880&height=70&lines=Welcome+to+SAHAYAK+ECOSYSTEM;Sahayak+AI+%7C+AI+Assistance+for+Every+Profession;Sahayak+B2B+%7C+Marketplace+%26+Trade+Management;Two+Independent+Platforms.+One+Unified+Vision." alt="Sahayak Ecosystem Animated Banner"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=30&duration=2600&pause=900&color=2563EB&center=true&vCenter=true&width=900&height=70&lines=Welcome+to+SAHAYAK+ECOSYSTEM;Sahayak+AI+%7C+AI+Assistance+for+Every+Profession;Sahayak+B2B+%7C+Marketplace+%26+Trade+Management;Two+Platforms.+One+Unified+Vision." alt="Sahayak Ecosystem Animated Introduction"/>
 </p>
 
 <p align="center">
-  <strong>Intelligent Multilingual Assistance for People. Structured Marketplace & Trade Management for Businesses.</strong>
+  **Intelligent Assistance for People. Smarter Trade Connections for Businesses.**
 </p>
 
 <p align="center">
   <a href="https://sahayak-ai-customer-website.vercel.app/">
-    <img src="https://img.shields.io/badge/Live_App-Sahayak_AI-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Sahayak AI Live"/>
+    <img src="https://img.shields.io/badge/Explore-Sahayak_AI-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Sahayak AI Live Website"/>
   </a>
   <a href="https://sahayak-b2b.netlify.app/">
-    <img src="https://img.shields.io/badge/Live_App-Sahayak_B2B-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Sahayak B2B Live"/>
-  </a>
-  <a href="https://github.com/jayasankartanguturi/SAHAYAK-AI-CUSTOMER-WEBSITE">
-    <img src="https://img.shields.io/badge/Original_Repo-Sahayak_AI-181717?style=for-the-badge&logo=github" alt="Sahayak AI Repo"/>
-  </a>
-  <a href="https://github.com/venkatavarshith999/SAHAYAK-B2B">
-    <img src="https://img.shields.io/badge/Original_Repo-Sahayak_B2B-181717?style=for-the-badge&logo=github" alt="Sahayak B2B Repo"/>
+    <img src="https://img.shields.io/badge/Explore-Sahayak_B2B-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Sahayak B2B Live Website"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-18.3-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 18"/>
-  <img src="https://img.shields.io/badge/Vite-5_%26_6-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4"/>
-  <img src="https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.12"/>
-  <img src="https://img.shields.io/badge/FastAPI-0.115+-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Node.js-20%2B_%2F_24-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express-4.21-000000?style=flat-square&logo=express&logoColor=white" alt="Express 4"/>
-  <img src="https://img.shields.io/badge/MongoDB_Atlas-Document_DB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB Atlas"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-Prisma_6_ORM-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL + Prisma 6"/>
-  <img src="https://img.shields.io/badge/Google_Gemini-AI_%26_Vision-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini"/>
+  <img src="https://img.shields.io/badge/Project-B.Tech_Capstone-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Domain-AI_%26_Business_Technology-16A34A?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Architecture-Two_Independent_Platforms-8B5CF6?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Repository-GitHub-181717?style=flat-square&logo=github"/>
 </p>
 
 ---
 
-## ✨ About Sahayak Ecosystem
+## 📌 About the Ecosystem
 
-**Sahayak Ecosystem** is a unified B.Tech academic capstone repository that brings together **two independent, production-deployed digital platforms** under a shared vision—while strictly preserving each platform's separate frontend, backend, database, authentication system, dependencies, and deployment pipeline.
+**Sahayak Ecosystem** is a unified software ecosystem that brings together two independently developed web platforms under one repository.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+The idea behind this project is to solve two different real-world problems through technology:
 
-### 🤖 Sahayak AI
-**AI Assistance for Every Profession**
+1. Making AI-powered information and assistance accessible to people across different professions.
+2. Making business discovery, supplier connections, and trade management easier for businesses.
 
-A multilingual, multimodal AI assistance platform built for citizens, farmers, fishermen, students, artisans, street vendors, and small business owners—offering grounded AI chat, Gemini Vision image analysis, voice interaction, PDF document RAG, live Agmarknet mandi prices, weather, and government scheme guidance.
+Instead of combining unrelated functionalities into one application, we have developed two dedicated platforms, each with its own purpose, frontend, backend, database, authentication, and deployment setup.
 
-- **Directory:** [`Sahayak-AI/`](./Sahayak-AI)
-- **Live Frontend:** [sahayak-ai-customer-website.vercel.app](https://sahayak-ai-customer-website.vercel.app/)
-- **Live Backend Health:** [sahayak-ai-customer-website.onrender.com/api/health](https://sahayak-ai-customer-website.onrender.com/api/health)
-- **Original Repository:** [jayasankartanguturi/SAHAYAK-AI-CUSTOMER-WEBSITE](https://github.com/jayasankartanguturi/SAHAYAK-AI-CUSTOMER-WEBSITE)
+### Our Two Platforms
 
-</td>
-<td width="50%" valign="top">
+| Platform | Purpose | Live Application |
+|---|---|---|
+| 🤖 **Sahayak AI** | AI Assistance for Every Profession | [Open Website](https://sahayak-ai-customer-website.vercel.app/) |
+| 🏢 **Sahayak B2B** | Marketplace & Trade Management | [Open Website](https://sahayak-b2b.netlify.app/) |
 
-### 🏢 Sahayak B2B
-**Marketplace & Trade Management**
+**Our vision:** Build technology that helps individuals access useful information and enables businesses to connect, collaborate, and grow.
 
-An AI-assisted B2B trading and procurement platform connecting retailers/buyers, wholesalers/sellers, manufacturers, workers, logistics partners, and super admins—featuring multi-portal RBAC, product catalogues, RFQs & quotations, the KAEN multi-round negotiation engine, order & shipment management, and a role-aware Gemini Business Copilot.
+---
 
-- **Directory:** [`Sahayak-B2B/`](./Sahayak-B2B)
-- **Live Platform:** [sahayak-b2b.netlify.app](https://sahayak-b2b.netlify.app/)
-- **Original Repository:** [venkatavarshith999/SAHAYAK-B2B](https://github.com/venkatavarshith999/SAHAYAK-B2B)
+# 🚀 Explore the Platforms
 
-</td>
-</tr>
-</table>
+## 01. 🤖 Sahayak AI
+### AI Assistance for Every Profession
 
-> **Architectural Independence:** `Sahayak-AI` and `Sahayak-B2B` do **not** share a database, backend process, or frontend bundle. Each application runs, builds, tests, and deploys independently.
+<p align="center">
+  <a href="https://sahayak-ai-customer-website.vercel.app/">
+    <img src="https://img.shields.io/badge/LAUNCH_SAHAYAK_AI-Visit_Live_Platform-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Launch Sahayak AI"/>
+  </a>
+</p>
+
+**Sahayak AI** is an AI-powered assistance platform designed to help people from different professions access information, understand documents, and get support through an easy-to-use digital interface.
+
+The platform aims to make AI more practical and accessible for citizens, farmers, fishermen, students, artisans, vendors, and small business owners.
+
+### Key Capabilities
+
+| Feature | Description |
+|---|---|
+| AI Assistant | Conversational AI assistance for user queries |
+| Multilingual Support | Communicate and access assistance in supported languages |
+| Voice Assistance | Voice-based interaction and speech-related capabilities |
+| Image Assistance | AI-powered image understanding and analysis |
+| Document Assistant | Upload and understand supported documents using AI |
+| Profession-Based Assistance | Information and guidance based on user requirements |
+| Government Schemes | Discover schemes and understand eligibility information |
+| Weather Updates | Access weather-related information |
+| Agriculture & Market Updates | Access agricultural market and commodity information |
+| User Services | Access supported account, saved information, and assistance features |
+
+### Technology
+
+- React and Vite frontend
+- Python and FastAPI backend
+- MongoDB Atlas
+- Google Gemini AI integration
+- Document processing and retrieval capabilities
+- External information and weather services
+- Vercel frontend deployment
+- Render backend deployment
+
+### Live Links
+
+- **Website:** https://sahayak-ai-customer-website.vercel.app/
+- **Backend Health:** https://sahayak-ai-customer-website.onrender.com/api/health
+- **Original Repository:** [Sahayak AI Customer Website](https://github.com/jayasankartanguturi/SAHAYAK-AI-CUSTOMER-WEBSITE)
+- **Source Folder:** [`Sahayak-AI/`](./Sahayak-AI)
+
+---
+
+## 02. 🏢 Sahayak B2B
+### Marketplace & Trade Management
+
+<p align="center">
+  <a href="https://sahayak-b2b.netlify.app/">
+    <img src="https://img.shields.io/badge/LAUNCH_SAHAYAK_B2B-Visit_Live_Platform-7C3AED?style=for-the-badge&logo=netlify&logoColor=white" alt="Launch Sahayak B2B"/>
+  </a>
+</p>
+
+**Sahayak B2B** is a business-to-business marketplace and trade management platform designed to connect retailers, wholesalers, manufacturers, distributors, farmers, artisans, institutional buyers, and other business users.
+
+The platform aims to organise business interactions in one place, making it easier to discover products, connect with suppliers, request quotations, negotiate prices, and manage trade-related activities.
+
+### Key Capabilities
+
+| Feature | Description |
+|---|---|
+| Business Portals | Dedicated access for different business roles |
+| Business Profiles | Create and manage business information |
+| Product Catalogue | Showcase products, stock, and pricing |
+| Supplier Discovery | Find potential business suppliers |
+| Buyer Management | Organise purchasing requirements |
+| RFQ Management | Request quotations from suppliers |
+| Quotation Comparison | Review supplier offers |
+| KAEN Negotiation | Structured multi-round business negotiation |
+| Order Management | Support business order workflows |
+| Logistics Management | Manage supported shipment and delivery workflows |
+| Workforce Management | Support worker-related operations |
+| AI Business Copilot | AI-assisted business information and support |
+| Role-Based Access | Control access according to user roles |
+
+### Business User Categories
+
+- Retailers and buyers
+- Wholesalers and sellers
+- Manufacturers
+- Distributors
+- Farmers and artisans
+- Institutional buyers
+- Workers and logistics partners
+- Platform administrators
+
+### Technology
+
+- Vite and JavaScript frontend
+- Node.js and Express backend
+- PostgreSQL database
+- Prisma ORM
+- Argon2id password hashing
+- HttpOnly session authentication
+- Google OAuth 2.0
+- Role-Based Access Control
+- Google Gemini AI integration
+- Netlify deployment
+
+### Live Links
+
+- **Website:** https://sahayak-b2b.netlify.app/
+- **Original Repository:** [Sahayak B2B](https://github.com/venkatavarshith999/SAHAYAK-B2B)
+- **Source Folder:** [`Sahayak-B2B/`](./Sahayak-B2B)
 
 ---
 
 # 🏗️ Ecosystem Architecture
 
+The ecosystem follows a two-platform architecture. Each platform has its own application stack and deployment pipeline.
+
 ```mermaid
 flowchart TB
-    subgraph Users["End Users & Businesses"]
-        U1["Citizens, Farmers, Fishermen, Students, Artisans, Vendors"]
-        U2["Retailers, Wholesalers, Manufacturers, Workers, Logistics, Admins"]
+    USERS["Users and Businesses"]
+
+    USERS --> AI["SAHAYAK AI"]
+    USERS --> B2B["SAHAYAK B2B"]
+
+    subgraph A["Platform 1 - AI Assistance"]
+        AI --> AFE["React + Vite Frontend"]
+        AFE --> ABE["Python + FastAPI Backend"]
+        ABE --> ADB[("MongoDB Atlas")]
+        ABE --> AG["Google Gemini AI"]
+        ABE --> AX["External Information APIs"]
+        AFE --> AV["Vercel Deployment"]
+        ABE --> AR["Render Deployment"]
     end
 
-    subgraph AI["Platform 1: Sahayak AI (Sahayak-AI/)"]
-        AIFE["React 18 + Vite 6 + Tailwind CSS v4\n(Vercel)"]
-        AIBE["Python 3.12 + FastAPI + Uvicorn\n(Render)"]
-        AIDB[("MongoDB Atlas\n(pymongo[srv])")]
-        AIGEM["Google Gemini API\n(google-genai: Text & Vision)"]
-        AIEXT["Agmarknet 2.0 + data.gov.in\n& Open-Meteo Weather"]
-        AIFE --> AIBE
-        AIBE --> AIDB
-        AIBE --> AIGEM
-        AIBE --> AIEXT
+    subgraph B["Platform 2 - B2B Trade"]
+        B2B --> BFE["Vite + JavaScript Frontend"]
+        BFE --> BBE["Node.js + Express Backend"]
+        BBE --> BDB[("PostgreSQL + Prisma")]
+        BBE --> BG["Google Gemini AI"]
+        BBE --> BK["KAEN Negotiation Engine"]
+        BFE --> BN["Netlify Deployment"]
     end
 
-    subgraph B2B["Platform 2: Sahayak B2B (Sahayak-B2B/)"]
-        B2BFE["Vite 5 + Vanilla JS ES Modules\n(Netlify)"]
-        B2BBE["Node.js 20+/24 + Express 4\n(Netlify Server / Node)"]
-        B2BDB[("PostgreSQL + Prisma 6 ORM\n(Relational DB)")]
-        B2BGEM["Google Gemini API\n(@google/genai Copilot)"]
-        KAEN["KAEN Multi-Round\nNegotiation Engine"]
-        B2BFE --> B2BBE
-        B2BBE --> B2BDB
-        B2BBE --> B2BGEM
-        B2BBE --> KAEN
-    end
-
-    U1 --> AIFE
-    U2 --> B2BFE
-    AIBE -. "Optional / Future Signed Bridge\n(Not coupled in core runtime)" .-> B2BBE
+    A -.-> FUTURE["Possible Future Integration"]
+    FUTURE -.-> B
 ```
 
----
+### Architectural Principles
 
-# 🚀 Platform Breakdown
+- Each platform maintains its own frontend and backend.
+- Each platform uses its own database.
+- Authentication and user roles are managed independently.
+- Dependencies and environment configurations remain separate.
+- Both platforms can be built, tested, and deployed independently.
+- Future integration can be introduced through secure APIs if required.
 
-## 01. 🤖 Sahayak AI — *AI Assistance for Every Profession*
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=21&duration=2500&pause=900&color=2563EB&center=true&vCenter=true&width=720&lines=Multilingual+AI+Chat+(English%2C+Telugu%2C+Hindi);Gemini+Vision+Image+Analysis+%26+PDF+Document+RAG;Live+Agmarknet+2.0+Mandi+Prices+%26+Weather;Government+Schemes+%26+Profession-Specific+Guidance" alt="Sahayak AI Capabilities"/>
-</p>
-
-### Verified Implemented Capabilities (`Sahayak-AI/`)
-| Module | Verified Implementation |
-|---|---|
-| 💬 **AI Assistant & Chat** | `chat_router.py` — Grounded multilingual chat (`English`, `Telugu`, `Hindi`) via `google-genai` (`gemini-3.5-flash-lite` + fallback chain) with persistent conversation history |
-| 🖼️ **Image Vision Analysis** | `media_router.py` — Gemini Vision analysis for JPG/PNG/WEBP/GIF uploads with magic-byte validation and crop/document/general guidance |
-| 📄 **Document Assistant (RAG)** | `media_router.py` + `rag.py` — PDF text extraction via PyMuPDF (`fitz`), summarization, and document Q&A |
-| 🎙️ **Voice & Translation** | `chat_router.py` + Web Speech API — Voice Q&A (`/api/voice/assist`) and multilingual translation (`/api/translate`) |
-| 🌾 **Live Agriculture Markets** | `agriculture_router.py` + `agmarknet_service.py` — Live Agmarknet 2.0 market catalog (`220+` AP markets), daily commodity prices, and cross-market comparison |
-| 🏛️ **Schemes, Weather & Alerts** | `services_router.py` + `weather_service.py` — Government scheme discovery & eligibility checks, Open-Meteo weather, and emergency helplines |
-| 🔐 **Auth & User Data** | `auth_router.py` + `user_data_router.py` — JWT Bearer auth, bcrypt password hashing, TOTP 2FA, Google Sign-In, saved answers, reminders, notifications, and support requests |
-
-### Planned / Future Enhancements (Not Yet Implemented)
-- WhatsApp AI Assistant & Phone IVR / Missed-Call AI access
-- Dedicated native mobile application
-- Expanded regional language voice packs
+> **Important:** Sahayak AI and Sahayak B2B are two independent applications inside one GitHub repository. They do not currently depend on a shared database or a single combined backend.
 
 ---
 
-## 02. 🏢 Sahayak B2B — *Marketplace & Trade Management*
+# 🛠️ Technology Stack
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=21&duration=2500&pause=900&color=7C3AED&center=true&vCenter=true&width=720&lines=6+Dedicated+Role-Based+B2B+Portals;Product+Catalogues%2C+RFQs+%26+Quotations;KAEN+Multi-Round+Negotiation+Engine;Fleet+Logistics%2C+Orders+%26+Gemini+Business+Copilot" alt="Sahayak B2B Capabilities"/>
-</p>
+The following table summarises the technology stacks documented for both applications.
 
-### Verified Implemented Capabilities (`Sahayak-B2B/`)
-| Module | Verified Implementation |
-|---|---|
-| 👥 **Multi-Portal RBAC** | 6 role-resolved portals: Retailer/Buyer, Wholesaler/Seller, Manufacturer, Worker, Logistics Partner, and Super Admin (`portalResolver.js` + RBAC middleware) |
-| 🏢 **Organizations & Verification** | `org.routes.js` + `admin.routes.js` — Organization profiles, GSTIN/PAN verification, branches, worker invitations, and tamper-evident admin audit logs |
-| 📦 **Seller Catalogue & Manufacturing** | `seller.routes.js` — SKU catalogue, MOQ & bulk pricing tiers, stock tracking, and production order stages |
-| 📋 **Buyer Discovery, RFQs & Quotes** | `buyer.routes.js` + `rfq.routes.js` — Verified supplier discovery, saved suppliers, purchase requests, RFQ broadcasting, and quotation comparison |
-| 🤝 **KAEN Negotiation & Partnerships** | `kaen.routes.js` + `partnership.routes.js` — Structured multi-round negotiation engine with concession floors, dual-party confirmation, and partnership workflows |
-| 🚚 **Orders, Logistics & Workforce** | `order.routes.js` + `logistics.routes.js` + `worker.routes.js` — Order fulfillment, fleet vehicle & shipment tracking, proof-of-delivery notes, worker tasks, attendance, and leave requests |
-| ✨ **AI Business Copilot & Messaging** | `ai.routes.js` + `chat.routes.js` — `@google/genai` role-aware copilot with retry/fallback/rate-limiting (`gemini-3.6-flash` → `3.5-flash` → `3.5-flash-lite`) + direct B2B messaging |
-| 🔐 **Enterprise Security** | `auth.routes.js` — Argon2id password hashing, HttpOnly SHA-256 session cookies, Google OAuth 2.0, CSRF origin validation, Helmet headers, and Zod schema validation |
-
----
-
-# 🛠️ Verified Technology Stack
-
-Every entry below is verified directly against `package.json`, `requirements.txt`, `prisma/schema.prisma`, `render.yaml`, `netlify.toml`, and `vercel.json`.
-
-| Layer | Sahayak AI (`Sahayak-AI/`) | Sahayak B2B (`Sahayak-B2B/`) |
+| Layer | Sahayak AI | Sahayak B2B |
 |---|---|---|
-| **Frontend** | React `18.3.1`, Vite `6.0.5`, React Router `7.18.5`, Tailwind CSS `4.0.0`, Framer Motion `11.15.0`, Lucide React | Vite `5.4.0`, Vanilla JavaScript (ES Modules), Custom SaaS CSS Design System |
-| **Backend** | Python `3.12`, FastAPI `>=0.115.0`, Uvicorn `>=0.32.0`, Pydantic `>=2.9.0` | Node.js `20+` / `24`, Express `4.21.2`, Zod `3.24.1`, Multer `1.4.5` |
-| **Database** | MongoDB Atlas (`pymongo[srv] >=4.10.0`) | PostgreSQL + Prisma `6.0.0` ORM (`backend/prisma/schema.prisma`) |
-| **Authentication** | PyJWT `>=2.9.0`, bcrypt `>=4.2.0`, TOTP 2FA, `google-auth` | HttpOnly Sessions, Argon2id (`argon2 0.41.1`), `google-auth-library 9.15.1`, RBAC, CSRF Guard, Helmet |
-| **AI & Document Engine** | `google-genai >=1.0.0` (Text & Vision), PyMuPDF (`pymupdf`) | `@google/genai ^1.0.0` (Role-aware Copilot) + KAEN Negotiation Engine |
-| **External APIs** | Agmarknet 2.0, `data.gov.in`, Open-Meteo Weather | Google OAuth 2.0, Google Gemini API |
-| **Hosting & Config** | Frontend: **Vercel** (`vercel.json`) · Backend: **Render** (`render.yaml`) | **Netlify** (`netlify.toml` + `@netlify/server` + `@netlify/database`) |
+| Frontend | React 18 | Vite + JavaScript |
+| Build Tool | Vite 6 | Vite 5 |
+| Backend | Python + FastAPI | Node.js + Express 4 |
+| Database | MongoDB Atlas | PostgreSQL |
+| ORM / Data Access | PyMongo | Prisma 6 |
+| AI Integration | Google Gemini | Google Gemini |
+| Authentication | JWT, bcrypt, TOTP and Google Sign-In | Argon2id, HttpOnly Sessions and Google OAuth |
+| Deployment | Vercel + Render | Netlify |
+
+*Exact dependency versions and environment requirements are maintained in each platform's package manifests and configuration files.*
 
 ---
 
@@ -183,123 +232,232 @@ Every entry below is verified directly against `package.json`, `requirements.txt
 
 ```text
 SahayakEcoSystem/
-├── Sahayak-AI/                          # Complete Sahayak AI platform (107 files)
-│   ├── frontend/                        # React 18 + Vite 6 + Tailwind CSS v4 (Vercel)
-│   ├── backend/                         # Python 3.12 + FastAPI + MongoDB + Gemini (Render)
-│   ├── interviewer notes/               # Field research notes
-│   ├── render.yaml                      # Render deployment specification
-│   └── README.md                        # Sahayak AI documentation
 │
-├── Sahayak-B2B/                         # Complete Sahayak B2B platform (92 files)
-│   ├── frontend/                        # Vite 5 + Vanilla JS ES Modules SPA
-│   ├── backend/                         # Express 4 + Prisma 6 + PostgreSQL + KAEN + Gemini
-│   ├── netlify/                         # Netlify server & database migrations
-│   ├── netlify.toml                     # Netlify build & server configuration
-│   ├── package.json                     # Workspace scripts (setup, dev, build:netlify)
-│   └── README.md                        # Sahayak B2B documentation
+├── Sahayak-AI/
+│   ├── frontend/
+│   ├── backend/
+│   ├── README.md
+│   └── ...
 │
-├── Documentation/                       # Central Ecosystem Documentation (8 files)
-│   ├── Architecture/                    # ECOSYSTEM-ARCHITECTURE.md
-│   ├── API-Documentation/               # API-REFERENCE.md
-│   ├── Database-Documentation/          # DATABASE-ARCHITECTURE.md
-│   ├── Deployment/                      # DEPLOYMENT-ARCHITECTURE.md
-│   ├── Integration-Documentation/       # INTEGRATION-AND-AUTH-ARCHITECTURE.md
-│   └── Capstone-Reports/                # Capstone PDF reports & slides
+├── Sahayak-B2B/
+│   ├── frontend/
+│   ├── backend/
+│   ├── README.md
+│   └── ...
 │
-├── Sahayak_Capstone_Improvements/       # Latest Improved Capstone Report (PDF)
-├── Sahayak_Presentation/                # Sahayak Eco System Pitch Deck (PDF + PPTX)
-├── README.md                            # Master ecosystem guide (this file)
-└── .gitignore                           # Protects .env, node_modules, dist, .venv
+├── Documentation/
+│   └── Project and technical documentation
+│
+├── Sahayak_Presentation/
+│   └── Project presentation materials
+│
+├── Sahayak_Capstone_Improvements/
+│   └── Capstone improvement report
+│
+├── .gitignore
+└── README.md
 ```
 
-### 📚 Key Documents & Presentations
-- **Architecture Overview:** [`Documentation/Architecture/ECOSYSTEM-ARCHITECTURE.md`](./Documentation/Architecture/ECOSYSTEM-ARCHITECTURE.md)
-- **API Reference:** [`Documentation/API-Documentation/API-REFERENCE.md`](./Documentation/API-Documentation/API-REFERENCE.md)
-- **Database Architecture:** [`Documentation/Database-Documentation/DATABASE-ARCHITECTURE.md`](./Documentation/Database-Documentation/DATABASE-ARCHITECTURE.md)
-- **Deployment Guide:** [`Documentation/Deployment/DEPLOYMENT-ARCHITECTURE.md`](./Documentation/Deployment/DEPLOYMENT-ARCHITECTURE.md)
-- **Integration & Auth Architecture:** [`Documentation/Integration-Documentation/INTEGRATION-AND-AUTH-ARCHITECTURE.md`](./Documentation/Integration-Documentation/INTEGRATION-AND-AUTH-ARCHITECTURE.md)
-- **Capstone Report (PDF):** [`Sahayak_Capstone_Improvements/Sahayak_AI_B2B_Improved_Capstone_Report.pdf`](./Sahayak_Capstone_Improvements/Sahayak_AI_B2B_Improved_Capstone_Report.pdf)
-- **Ecosystem Presentation:** [`Sahayak_Presentation/Sahayak_Eco_System_PPT.pdf`](./Sahayak_Presentation/Sahayak_Eco_System_PPT.pdf) ([`.pptx` download](./Sahayak_Presentation/Sahayak_Eco_System_PPT.pptx))
+The folders preserve the two original projects within a single repository while keeping their application code independent.
 
 ---
 
-# ⚙️ Getting Started (Run Independently)
+# ⚙️ Getting Started
 
-### Prerequisites
-- **Git**, **Node.js 20+ / 24**, **npm**, **Python 3.12**
-- **MongoDB** (local or MongoDB Atlas) for `Sahayak-AI`
-- **PostgreSQL** for `Sahayak-B2B`
-- **Google Gemini API Key** (configured via `.env`, never committed)
+## Prerequisites
 
-### Clone the Repository
+Install the following tools before running the projects:
+
+- Git
+- Node.js and npm
+- Python 3.12
+- Visual Studio Code
+- MongoDB connection for Sahayak AI
+- PostgreSQL connection for Sahayak B2B
+
+## 1. Clone the Combined Repository
+
 ```bash
 git clone https://github.com/jayasankartanguturi/SahayakEcoSystem.git
+```
+
+## 2. Open the Repository
+
+```bash
 cd SahayakEcoSystem
 ```
 
-### 1. Run Sahayak AI (`Sahayak-AI/`)
-```bash
-# Backend (FastAPI on http://localhost:8000)
-cd Sahayak-AI/backend
-cp .env.example .env   # Fill in GEMINI_API_KEY, MONGODB_URI, JWT_SECRET
-python -m venv .venv
-# Windows: .venv\Scripts\activate  |  macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
-uvicorn app.main:app --reload --port 8000
+## 3. Run Sahayak AI
 
-# Frontend (Vite on http://localhost:5173) — in a new terminal
-cd Sahayak-AI/frontend
-cp .env.example .env
-npm install
-npm run dev
+Open the Sahayak AI folder:
+
+```bash
+cd Sahayak-AI
 ```
 
-### 2. Run Sahayak B2B (`Sahayak-B2B/`)
+Refer to [`Sahayak-AI/README.md`](./Sahayak-AI/README.md) for the exact frontend and backend setup instructions.
+
+The general setup involves:
+
+1. Installing frontend dependencies.
+2. Creating the required Python environment.
+3. Installing backend requirements.
+4. Configuring MongoDB and the required API credentials.
+5. Starting the backend and frontend services.
+
+## 4. Run Sahayak B2B
+
+Open a separate terminal:
+
 ```bash
-cd Sahayak-B2B
-cp backend/.env.example backend/.env   # Fill in DATABASE_URL, SESSION_SECRET, CSRF_SECRET, GEMINI_API_KEY
-npm run setup                          # Installs backend + frontend dependencies & generates Prisma client
-npm run db:migrate                     # Runs PostgreSQL Prisma migrations
-
-# Start Backend (Express on http://localhost:4000)
-npm run dev:backend
-
-# Start Frontend (Vite on http://localhost:5173) — in a new terminal
-npm run dev:frontend
+cd SahayakEcoSystem/Sahayak-B2B
 ```
 
----
+Refer to [`Sahayak-B2B/README.md`](./Sahayak-B2B/README.md) for the exact setup instructions.
 
-# 🔗 Original Repositories & Live Deployments
+The general setup involves:
 
-| Platform | Original GitHub Repository | Live Deployment |
-|---|---|---|
-| **Sahayak AI** | [jayasankartanguturi/SAHAYAK-AI-CUSTOMER-WEBSITE](https://github.com/jayasankartanguturi/SAHAYAK-AI-CUSTOMER-WEBSITE) | [sahayak-ai-customer-website.vercel.app](https://sahayak-ai-customer-website.vercel.app/) (API on Render) |
-| **Sahayak B2B** | [venkatavarshith999/SAHAYAK-B2B](https://github.com/venkatavarshith999/SAHAYAK-B2B) | [sahayak-b2b.netlify.app](https://sahayak-b2b.netlify.app/) |
+1. Installing frontend and backend dependencies.
+2. Configuring PostgreSQL.
+3. Setting the required environment variables.
+4. Generating the Prisma Client.
+5. Running the required database migrations.
+6. Starting the backend and frontend services.
 
----
-
-# 🔐 Security Practices
-- Environment templates are provided in [`Sahayak-AI/backend/.env.example`](./Sahayak-AI/backend/.env.example), [`Sahayak-AI/frontend/.env.example`](./Sahayak-AI/frontend/.env.example), and [`Sahayak-B2B/backend/.env.example`](./Sahayak-B2B/backend/.env.example). **Never commit real `.env` files or API keys.**
-- Separate authentication, password hashing (`bcrypt` / `Argon2id`), rate limiting, input validation (`Pydantic` / `Zod`), and strict CORS policies are enforced in each platform independently.
+> Use the commands and environment-variable names documented in each application's own README and `.env.example` files. The two applications require separate configurations.
 
 ---
 
-# 👨‍💻 Project Team & Academic Details
+# 🔐 Security and Configuration
 
-| Detail | Information |
+Security is an important part of both platforms.
+
+### Security Practices
+
+- Environment-based configuration.
+- Protected backend routes.
+- Input validation.
+- Authentication and authorization.
+- Role-based access control where applicable.
+- Secure password handling.
+- Database access protection.
+- Controlled handling of uploaded files.
+- Secure session and token handling.
+
+### Environment Variables
+
+Each application maintains its own environment configuration.
+
+**Important:**
+- Never commit `.env` files containing real credentials.
+- Do not expose API keys in frontend code.
+- Keep database credentials private.
+- Use `.env.example` files to document required configuration variables.
+- Configure production secrets through the respective hosting platforms.
+
+---
+
+# 🧪 Build and Verification
+
+The combined repository has undergone a source-code and build-verification pass, as documented in the project audit.
+
+| Verification Area | Reported Result |
 |---|---|
-| **Institution** | SRM University-AP |
-| **Programme** | B.Tech — Computer Science and Engineering (Product Engineering with AI) |
-| **Project Type** | Academic Capstone Project |
-| **Contributors** | **Jayasankar Tanguturi** (`Sahayak AI` & Master Ecosystem) · **Kundrapu Venkata Varshith** (`Sahayak B2B` & Ecosystem Co-Lead) |
+| Sahayak AI source-file comparison | 107 / 107 files matched |
+| Sahayak B2B source-file comparison | 92 / 92 files matched |
+| Sahayak AI Python syntax compilation | 29 files passed |
+| Sahayak AI frontend build | Passed |
+| Sahayak B2B frontend build | Passed |
+| Sahayak B2B backend stabilization unit tests | 10 / 10 passed |
+| Relative import checks | No broken imports reported |
+| Committed `.env` files | 0 reported |
+| Build and dependency artifacts committed | None reported |
+
+### Remaining Verification
+
+Some environment-dependent tests still require local services:
+
+- Sahayak AI database-backed runtime testing requires MongoDB.
+- Sahayak B2B database integration tests require PostgreSQL and the appropriate environment configuration.
+
+Therefore, the reported frontend builds and selected backend checks have passed, but the remaining database-dependent integration checks should be completed separately.
 
 ---
+
+# 🎯 Project Objectives
+
+The Sahayak Ecosystem is built around the following objectives:
+
+1. Make AI-powered assistance more accessible and practical.
+2. Support users from different professions and backgrounds.
+3. Simplify access to useful information and digital services.
+4. Connect businesses through a structured B2B marketplace.
+5. Improve supplier discovery and buyer-seller communication.
+6. Support organised quotation, negotiation, and trade workflows.
+7. Develop two scalable platforms with independent architectures.
+8. Build a foundation for future integration and expansion.
+
+---
+
+# 🔮 Future Scope
+
+Both platforms can continue evolving independently while contributing to the larger Sahayak vision.
+
+| Sahayak AI | Sahayak B2B |
+|---|---|
+| Expanded regional-language support | Advanced supplier matching |
+| Improved voice interaction | Enhanced business analytics |
+| WhatsApp integration | Advanced order tracking |
+| Phone IVR assistance | Improved logistics workflows |
+| Mobile application | Better marketplace discovery |
+| Enhanced document intelligence | Expanded business integrations |
+| More profession-specific assistance | Additional negotiation capabilities |
+
+*These are future development opportunities, not claims that every item is already implemented.*
+
+---
+
+# 👥 Project Team
+
+**Academic Project:** B.Tech CSE – Product Engineering with AI
+
+**Institution:** SRM University-AP
+
+| Team Member | Role |
+|---|---|
+| Jayasankar Tanguturi | CTO |
+| Kundrapu Venkata Varshith | CEO |
+
+---
+
+# 🔗 Project Resources
+
+| Resource | Link |
+|---|---|
+| Combined GitHub Repository | [SahayakEcoSystem](https://github.com/jayasankartanguturi/SahayakEcoSystem) |
+| Sahayak AI Live Website | [Open Sahayak AI](https://sahayak-ai-customer-website.vercel.app/) |
+| Sahayak B2B Live Website | [Open Sahayak B2B](https://sahayak-b2b.netlify.app/) |
+| Original Sahayak AI Repository | [GitHub](https://github.com/jayasankartanguturi/SAHAYAK-AI-CUSTOMER-WEBSITE) |
+| Original Sahayak B2B Repository | [GitHub](https://github.com/venkatavarshith999/SAHAYAK-B2B) |
+
+---
+
+# ⭐ Our Vision
+
+We believe technology should make everyday life easier and create better opportunities for businesses.
+
+**Sahayak AI** focuses on helping people through accessible AI assistance.
+
+**Sahayak B2B** focuses on helping businesses connect and manage trade more effectively.
+
+Together, they form the **Sahayak Ecosystem** — two independent platforms working towards one larger vision.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=24&duration=2500&pause=1000&color=2563EB&center=true&vCenter=true&width=850&height=65&lines=SAHAYAK+ECOSYSTEM;Sahayak+AI+%2B+Sahayak+B2B;Built+with+Verified+Engineering+for+People+and+Businesses." alt="Sahayak Ecosystem Closing Animation"/>
+  <strong>SAHAYAK ECOSYSTEM</strong>
+  <br/>
+  <em>Empowering People. Connecting Businesses. Building with Technology.</em>
 </p>
 
 <p align="center">
-  <strong>🤖 Sahayak AI + 🏢 Sahayak B2B = 🌐 Sahayak Ecosystem</strong>
+  Made with dedication by the Sahayak Project Team.
 </p>
