@@ -151,17 +151,17 @@ Sahayak B2B is organised around business users, marketplace functionality, backe
 
 ## 🧠 Technology Stack
 
-The following table provides a high-level technology overview. Confirm exact frameworks, packages, and versions using the repository's source code and dependency files before treating this as a verified inventory.
+Verified directly against `package.json`, `backend/package.json`, `frontend/package.json`, `backend/prisma/schema.prisma`, and `netlify.toml`:
 
 | Category | Technology |
 |---|---|
-| Frontend | Verify from repository |
-| Programming Language | Verify from repository |
-| Backend | Verify from repository |
-| Database | Verify from repository |
-| Authentication | Verify from repository |
-| API Communication | Verify from repository |
-| Deployment | Verify from repository |
+| Frontend | Vite 5 + Vanilla JavaScript (ES Modules) + Custom SaaS CSS Design System |
+| Programming Language | JavaScript (ES Modules, Node.js 20+ / 24) |
+| Backend | Express 4 (`backend/src/server.js`), Zod validation, Multer uploads, Helmet, CORS |
+| Database | PostgreSQL + Prisma 6 ORM (`backend/prisma/schema.prisma`) |
+| Authentication | HttpOnly SHA-256 Sessions, Argon2id password hashing, Google OAuth 2.0, CSRF Guard, RBAC |
+| AI & Negotiation | Google Gemini (`@google/genai`) Role-Aware Business Copilot + KAEN Negotiation Engine |
+| Deployment | Netlify (`netlify.toml`, `@netlify/server`, `@netlify/database`) — [sahayak-b2b.netlify.app](https://sahayak-b2b.netlify.app/) |
 | Version Control | Git and GitHub |
 
 ## 🔄 Business Workflow
