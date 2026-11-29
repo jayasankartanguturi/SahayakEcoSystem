@@ -161,6 +161,16 @@ The platform aims to organise business interactions in one place, making it easi
 - **Source Folder:** [`Sahayak-B2B/`](./Sahayak-B2B)
 
 ---
+## Project Documentation
+
+The following documents explain the project, its research, presentation and technical architecture.
+
+| No. | Documentation | Description |
+| --- | --- | --- |
+| 01 | [Problem Statement and Solution](docs/01_PROBLEM_STATEMENT_AND_SOLUTION.md) | Problems identified and proposed solutions for Sahayak AI and Sahayak B2B. |
+| 02 | [Field Evidence](docs/02_FIELD_EVIDENCE.md) | Research areas, observations and supporting evidence related to the project. |
+| 03 | [Presentation Slides](docs/03_PRESENTATION_SLIDES.md) | Project presentation and supporting slide materials. |
+| 04 | [System Architecture](docs/04_SYSTEM_ARCHITECTURE.md) | System design, application architecture, data flow and deployment structure. |
 
 # 🏗️ Ecosystem Architecture
 
