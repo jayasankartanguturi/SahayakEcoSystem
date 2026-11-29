@@ -233,6 +233,14 @@ The following table summarises the technology stacks documented for both applica
 ```text
 SahayakEcoSystem/
 │
+├── README.md
+│
+├── docs/
+│   ├── 01_PROBLEM_STATEMENT_AND_SOLUTION.md
+│   ├── 02_FIELD_EVIDENCE.md
+│   ├── 03_PRESENTATION_SLIDES.md
+│   └── 04_SYSTEM_ARCHITECTURE.md
+│
 ├── Sahayak-AI/
 │   ├── frontend/
 │   ├── backend/
@@ -254,9 +262,17 @@ SahayakEcoSystem/
 ├── Sahayak_Capstone_Improvements/
 │   └── Capstone improvement report
 │
-├── .gitignore
-└── README.md
+└── .gitignore
 ```
+
+### Core Documentation (`docs/`)
+
+| Document | Description |
+|---|---|
+| [`docs/01_PROBLEM_STATEMENT_AND_SOLUTION.md`](./docs/01_PROBLEM_STATEMENT_AND_SOLUTION.md) | Problem statements, proposed & implemented solutions, and roadmap separation |
+| [`docs/02_FIELD_EVIDENCE.md`](./docs/02_FIELD_EVIDENCE.md) | Field research, interview questions, stakeholder insights, and field note photos |
+| [`docs/03_PRESENTATION_SLIDES.md`](./docs/03_PRESENTATION_SLIDES.md) | Slide-by-slide summary of the 8-slide Sahayak Ecosystem capstone deck |
+| [`docs/04_SYSTEM_ARCHITECTURE.md`](./docs/04_SYSTEM_ARCHITECTURE.md) | Verified two-platform architecture, stacks, API routes, security, and deployment |
 
 The folders preserve the two original projects within a single repository while keeping their application code independent.
 
